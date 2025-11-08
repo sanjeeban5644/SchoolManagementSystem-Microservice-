@@ -35,6 +35,11 @@ public class StudentCreationController {
         return response;
     }
 
+    @GetMapping(path="/helloStudent")
+    public String helloStudent(){
+        return "Hello I am a Student";
+    }
+
 
 
 

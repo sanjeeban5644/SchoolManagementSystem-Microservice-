@@ -9,10 +9,14 @@
         <module name="StudentService" />
         <module name="AdminService" />
         <module name="TeacherService" />
+        <module name="DiscoveryService" />
+        <module name="ApiGateway" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
       <module name="AdminService" target="19" />
+      <module name="ApiGateway" target="19" />
+      <module name="DiscoveryService" target="19" />
       <module name="StudentService" target="19" />
       <module name="TeacherService" target="19" />
     </bytecodeTargetLevel>
@@ -20,6 +24,8 @@
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="AdminService" options="-parameters" />
+      <module name="ApiGateway" options="-parameters" />
+      <module name="DiscoveryService" options="-parameters" />
       <module name="StudentService" options="-parameters" />
       <module name="TeacherService" options="-parameters" />
     </option>
